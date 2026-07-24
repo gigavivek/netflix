@@ -1,0 +1,90 @@
+<html>
+    <head>
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="student.css">
+    </head>
+    <body>
+        <h1 class="dotted">Student registration Form</h1>
+        <p class="dotted">This is a dotted border paragraph.</p>
+    <!-- <p class="dashed">This is a dashed border paragraph.</p>
+    <p class="solid">This is a solid border paragraph.</p>
+    <p class="double">This is a double border paragraph.</p>
+    <p class="groove">This is a groove border paragraph.</p>
+    <p class="ridge">This is a ridge border paragraph.</p>
+    <p class="inset">This is an inset border paragraph.</p>
+    <p class="outset">This is an outset border paragraph.</p> -->
+
+        <section>
+            <form action="form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="fname">Father's Name:</label>
+                <input type="text" id="fname" name="fname" required><br><br>
+
+                <label for="mname">Mother's Name:</label>
+                <input type="text" id="mname" name="mname" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="text" id="phone" name="phone" required><br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required><br><br>
+
+                <label for="photo" >Photo</label>
+                <input type="file" id="photo" name="photo" required><br><br>
+
+                <label for="gender">Gender:  </label>
+                <input type="radio" id="male" name="gender"  required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" required>
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" required>
+                <label for="other">others</label><br><br>
+
+                <label for="hobbies">Hobbies:</label>
+                <input type="checkbox" id="reading" name="hobbies">
+                <label for="reading">Reading</label>
+
+                <input type="checkbox" id="sports" name="hobbies">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="hobbies">
+                <label for="music">Music</label><br><br>
+
+                <label for="course">Course:</label>
+                <select name="course" id="course" required>
+                    <option value="">Select</option>
+                    <option value="BSC">BSC</option>
+                    <option value="MCA">MCA</option>
+                    <option value="BCA">BCA</option>
+                </select><br><br>
+
+                <label id="skills">Skills:</label>
+                <input type="checkbox" id="java" required>
+                <label for="java">Java</label>
+                <input type="checkbox" id="python" name="skills">
+                <label for="python">Python</label>
+                <input type="checkbox" id="c">
+                <label for="c">C/C++</label>
+                <input type="checkbox" id="js" name="skills">
+                <label for="js">JavaScript</label><br><br>
+
+                <label for="add">Address:</label><br>
+                <textarea name="add" id="add"></textarea><br><br>
+
+                <input type="reset" value="Reset">
+                <input type="submit" value="Submit">
+                
+            </form>
+        </section>
+    </body>
+</html>
